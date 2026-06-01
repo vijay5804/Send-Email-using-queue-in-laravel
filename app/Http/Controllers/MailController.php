@@ -16,7 +16,7 @@ class MailController extends Controller
             'body' => 'This is a body testing'
         ];
 
-        Mail::to('2004vijayvijay@gmail.com')->send(new TestMail($data));
+        Mail::to('2004vijayvijay@gmail.com')->queue(new TestMail($data));
 
         dd("sent email...");
     }
